@@ -1,0 +1,42 @@
+{
+ "formato": "syshealth-modelos-manifesto",
+ "versao": 1,
+ "release": "e5-small-int8-v1",
+ "modelo": {
+  "id": "e5-small-int8",
+  "licenca": "MIT",
+  "origem": "intfloat/multilingual-e5-small",
+  "revisao_origem": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "fp32_sha256": "ca456c06b3a9505ddfd9131408916dd79290368331e7d76bb621f1cba6bc8665",
+  "fp32_bytes": 470268510,
+  "quantizacao": {
+   "ferramenta": "onnxruntime.quantization.quantize_dynamic",
+   "onnxruntime": "1.32.0",
+   "weight_type": "QInt8",
+   "demais_parametros": "padrao",
+   "python": "3.12.16",
+   "onnx": "1.24.0",
+   "numpy": "2.5.5"
+  }
+ },
+ "arquivos": [
+  {
+   "nome": "model.onnx",
+   "sha256": "8da4c9ba0ad59f58e8566839425d7fd6339d31414d0ce5cba2d7d0afb75dd8b6",
+   "bytes": 118101091
+  },
+  {
+   "nome": "tokenizer.json",
+   "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+   "bytes": 17082730
+  }
+ ],
+ "uso": {
+  "prefixo": "query: ",
+  "truncamento": 256,
+  "pooling": "media mascarada",
+  "normalizacao": "L2",
+  "dimensao": 384
+ },
+ "estado": "RASCUNHO — nao publicado"
+}
